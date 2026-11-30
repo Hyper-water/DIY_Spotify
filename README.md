@@ -4,7 +4,7 @@
 
 ## 快速开始
 
-1. [下载 ZIP](https://github.com/Hyper-water/DIY_Spotify/archive/refs/heads/main.zip)。如果 ZIP 的右键**属性**里有**解除锁定**，勾选并应用，然后解压。
+1. [下载安装工具 ZIP](https://github.com/Hyper-water/DIY_Spotify/raw/refs/heads/main/downloads/DIY_Spotify.zip)。如果 ZIP 的右键**属性**里有**解除锁定**，勾选并应用，然后解压。
 2. 在平时使用 Spotify 的 Windows 账户下，双击解压目录中的 **`Install-Spotify.cmd`**。
 3. 在弹出的窗口中，选择一个本地 NTFS 磁盘上的空文件夹，或用**新建文件夹**按钮创建一个专用目录。选好后点击**确定**。点击**取消**会退出安装。
 4. 等窗口显示 `Spotify is installed at …\Spotify.exe`，就可以从开始菜单打开 Spotify。
